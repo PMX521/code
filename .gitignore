@@ -1,0 +1,35 @@
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# R project files
+*.Rproj
+
+# Output files (large files)
+results/*.pdf
+results/*.tiff
+results/*.png
+
+# Data files (due to privacy)
+data/*.txt
+data/*.csv
+data/*.xlsx
+
+# Temporary files
+*~
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Large binary files
+*.zip
+*.tar.gz
+*.tgz

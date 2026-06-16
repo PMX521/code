@@ -1,0 +1,7 @@
+Model	N	Infection	Non_infection	AUC	CI_lower	CI_upper	Sensitivity	Specificity	Threshold
+Risk Only (Train)	116	63	53	0.9432	0.906	0.9805	0.937	0.811	0.698
+Risk Only (Test)	48	26	22	0.9878	0.9652	1	0.962	0.955	0.715
+Clinical Only (Train)	116	63	53	0.7125	0.6168	0.8082	0.857	0.528	0.426
+Clinical Only (Test)	48	26	22	0.6451	0.4832	0.807	0.731	0.591	0.453
+Full Model (Train)	116	63	53	0.9479	0.909	0.9867	0.952	0.83	0.494
+Full Model (Test)	48	26	22	0.9598	0.9046	1	0.962	0.909	0.602

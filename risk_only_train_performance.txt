@@ -1,0 +1,19 @@
+Metric	Value
+Model	Risk Only (training set; microbiome risk score)
+N	116
+Infection_n	63
+Non_infection_n	53
+AUC	0.943
+AUC_CI_lower	0.906
+AUC_CI_upper	0.980
+AUC_reported	0.942 (manuscript figure 4.pdf; recomputed 0.943)
+Sensitivity	0.937
+Sensitivity_CI_lower	0.875
+Sensitivity_CI_upper	0.986
+Specificity	0.811
+Specificity_CI_lower	0.700
+Specificity_CI_upper	0.914
+Threshold	0.698
+Figure_reference	4.pdf
+Method_AUC_CI	DeLong (pROC ci.auc)
+Method_SensSpec_CI	Bootstrap 1000 replicates at Youden-optimal threshold
